@@ -3,6 +3,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=mod-rebirth)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=mod-rebirth)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=mod-rebirth)
 <!-- links:end -->
 
 A **rebirth / prestige-reset** module for the mod-playerbots AzerothCore fork (WotLK 3.3.5a).
@@ -31,6 +32,8 @@ applies to real players.
    ```
 
    (Use `Rebirth.NpcEntry` if you changed it.)
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=mod-rebirth).
 
 ## Config (`mod_rebirth.conf`)
 
